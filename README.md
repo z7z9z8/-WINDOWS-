@@ -1,6 +1,6 @@
 # MiniTask 轻量性能监视器
 
-[下载 Windows x64 版](https://github.com/z7z9z8/-WINDOWS-/releases/latest/download/MiniTask.exe) · [查看版本和 SHA-256 校验文件](https://github.com/z7z9z8/-WINDOWS-/releases/latest)
+[下载 Windows x64 版](https://github.com/z7z9z8/-WINDOWS-/raw/refs/tags/v1.0.0/dist/MiniTask.exe) · [SHA-256 校验文件](dist/SHA256SUMS.txt) · [发布记录](https://github.com/z7z9z8/-WINDOWS-/releases)
 
 适用系统为 Windows 10 1607 及以上版本和 Windows 11，处理器架构为 x64。建议使用装有简体中文字体的系统。双击 MiniTask.exe 即可运行。程序未做代码签名，无需安装，不请求管理员权限。
 

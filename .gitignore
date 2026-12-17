@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+/test_metrics
+.vs/

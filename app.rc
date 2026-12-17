@@ -1,0 +1,5 @@
+1 24 "app.manifest"
+1 ICON "app.ico"
+11 ICON "cpu.ico"
+12 ICON "memory.ico"
+13 ICON "temp.ico"
